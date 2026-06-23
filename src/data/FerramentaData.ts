@@ -44,7 +44,7 @@ export async function editarFerramenta(id: number, ferramenta: Ferramenta) {
 }
 
 
-export async function deletarFerramenta(id: number, ferramenta: Ferramenta) {
+export async function deletarFerramenta(id: number) {
     const [resultado]: any = await conexao.query(
         "DELETE FROM ferramentas WHERE id=?",
         [id]
@@ -52,3 +52,5 @@ export async function deletarFerramenta(id: number, ferramenta: Ferramenta) {
     return resultado.affectedRows > 0;
     
 }
+
+
