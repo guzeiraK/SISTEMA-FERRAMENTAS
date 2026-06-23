@@ -110,6 +110,6 @@ export async function DELETE(request: Request, {params}: Params ) {
     return NextResponse.json(
         {mensagem:"ferramenta excluida com sucesso"},
         {status:200}
-    )
+    );
 }
 
